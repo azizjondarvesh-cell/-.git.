@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tower Simulator 20</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="logo">🏢 TOWER <span>SIMULATOR</span></div>
+    <div class="status">● SIMULATION ONLINE</div>
+    <button id="adminToggle">ADMIN</button>
+  </div>
+
+  <div class="main">
+
+    <div class="scene" id="scene">
+      <div class="loading">3D SIMULATOR LOADING...</div>
+    </div>
+
+    <div class="sidepanel">
+
+      <h2>ЛИФТ</h2>
+      <div class="floor-display">
+        <span id="floorDisplay">01</span>
+        <small>ЭТАЖ</small>
+      </div>
+
+      <div class="floor-buttons" id="floorButtons"></div>
+
+      <button id="doorButton" class="wide-btn">ОТКРЫТЬ / ЗАКРЫТЬ</button>
+
+      <div class="info">
+        <p>Лифт: <span id="liftStatus">Стоит</span></p>
+        <p>Двери: <span id="doorStatus">Закрыты</span></p>
+        <p>Людей: <span id="peopleCount">0</span></p>
+      </div>
+
+      <div class="admin-panel hidden" id="adminPanel">
+        <h2>ADMIN PANEL</h2>
+        <button id="spawnPeople">+ Добавить людей</button>
+        <button id="lightsButton">Свет: ON/OFF</button>
+        <button id="resetButton">Сброс лифта</button>
+        <div class="admin-chat">
+          <h3>ADMIN ASSISTANT</h3>
+          <div id="chatMessages">
+            <div class="msg bot">Система готова. Чем помочь?</div>
+          </div>
+          <input id="adminInput" placeholder="Напиши команду...">
+          <button id="sendAdmin">ОТПРАВИТЬ</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="bottom">
+    <span>20 ЭТАЖЕЙ</span>
+    <span>3D BUILDING SIMULATION</span>
+    <span>WASD / MOUSE</span>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
